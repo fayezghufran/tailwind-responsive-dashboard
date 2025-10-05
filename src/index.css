@@ -1,0 +1,35 @@
+@import url("https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  --font-quickSand: "Quicksand", sans-serif;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+* {
+  @apply transition-colors duration-300;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: theme("colors.gray.400");
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: theme("colors.gray.500");
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+/* 
+.glass {
+  @apply bg-white/70 dark:bg-gray-800/70 backdrop-blur-md border border-gray-200 dark:border-gray-700;
+} */
